@@ -341,6 +341,37 @@ html[data-theme="light"] .theme-icon-sun {
   font-weight: 650;
 }
 
+.hero-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  margin-top: 18px;
+}
+
+.hero-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  border-bottom: 1px solid transparent;
+  padding: 4px 0;
+  color: var(--muted);
+  font-size: 0.78rem;
+  font-weight: 700;
+  transition: color 180ms ease, border-color 180ms ease;
+}
+
+.hero-links a:hover,
+.hero-links a:focus-visible {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.hero-links .icon-mask {
+  width: 16px;
+  height: 16px;
+  flex-basis: 16px;
+}
+
 .hero-actions {
   display: flex;
   flex-wrap: wrap;
@@ -435,7 +466,7 @@ html[data-theme="light"] .theme-icon-sun {
   fill: var(--paper);
   stroke: var(--accent);
   stroke-width: 3;
-  transform-origin: 420px 176px;
+  transform-origin: 410px 150px;
   animation: pulse-node 2.8s ease-in-out infinite;
 }
 
@@ -831,9 +862,9 @@ html[data-theme="light"] .impact-item strong {
   .theme-toggle { margin: 16px 24px 22px; }
   .hero { padding-top: 54px; }
   .hero h1 { white-space: normal; }
-  .hero-content { min-height: 480px; }
+  .hero-content { min-height: auto; }
   .hero-copy { width: 100%; }
-  .system-flow { top: 210px; right: -120px; width: 92vw; opacity: 0.76; }
+  .system-flow { position: relative; top: auto; right: auto; width: 100%; margin-top: 28px; opacity: 0.84; }
   .section-grid,
   .section-grid-wide { grid-template-columns: 52px 1fr; gap: 20px; }
   .section-intro,
@@ -863,8 +894,10 @@ html[data-theme="light"] .impact-item strong {
   .primary-nav { top: 71px; }
   .hero h1 { font-size: clamp(3rem, 14vw, 4.8rem); line-height: 0.95; }
   .hero-role { font-size: 1.65rem; }
-  .hero-content { min-height: 500px; }
-  .system-flow { top: 290px; right: -210px; width: 150vw; opacity: 0.58; }
+  .hero-content { min-height: auto; }
+  .system-flow { top: auto; right: auto; width: 118%; margin-left: -9%; opacity: 0.78; }
+  .hero-links { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 14px; }
+  .hero-links a { min-width: 0; overflow-wrap: anywhere; }
   .hero-actions { align-items: stretch; flex-direction: column; }
   .button { width: 100%; }
   .impact-band { grid-template-columns: 1fr; }
